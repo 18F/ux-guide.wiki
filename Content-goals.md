@@ -1,4 +1,4 @@
-As our vision for this guide has evolved, our original goals for it have become more resolute. This page contains section-specific goals to help orient people interested in [contributing](https://github.com/18f/ux-guide/CONTRIBUTING.md).
+As our vision for this guide has evolved, our original goals for it have become more resolute. This page contains section-specific goals to help orient 18F staff interested in [contributing](https://github.com/18F/ux-guide/blob/master/CONTRIBUTING.md).
 
 ## Overall guide
 

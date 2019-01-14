@@ -66,7 +66,7 @@ The following goals relate directly to the sections outlined in the [table of co
 1. Communicate about research effectively and clearly with other 18F staff
 1. Involve team members in the research process
 1. Choose and plan appropriate methods/timelines in various project contexts 
-1. Navigate recruiting in government 
+1. Navigate research recruiting in government 
 1. Share/socialize research findings with team members, stakeholders, and the public 
 
 

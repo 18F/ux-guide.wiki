@@ -73,7 +73,7 @@ The following goals relate directly to the sections outlined in the [table of co
 ### Design
 
 *After reading **the design section,** 18F staff will be able to:*
-1. Identify prototyping scenarios, setup a prototyping tool, and collaboratively create a prototype of appropriate fidelity
+1. Identify prototyping scenarios, set up a prototyping tool, and collaboratively create a prototype of appropriate fidelity
 1. Build static sites that self-deploy with Federalist
 1. Collaborate more effectively with the Content & Visual Design teams
 1. Account for accessibility

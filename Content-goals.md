@@ -23,7 +23,7 @@ As our vision for this guide has evolved, our original goals for it have become 
 
 ## Section-specific goals
 
-The following goals relate directly to the sections outlined in the [table of contents](https://github.com/18f/ux-guide#table-of-contents)
+The following goals relate directly to the sections outlined in the [table of contents](https://github.com/18f/ux-guide#table-of-contents).
 
 ### Introduction
 
@@ -87,7 +87,6 @@ The following goals relate directly to the sections outlined in the [table of co
 1. Create materials using our brand
 
 
-#### References
+## References
 
-- [How I Teach - Reflecting on 15 years in design education by Jon Kolko — Course outcomes](https://www.howiteachdesign.com/01_1_courseplans_outcomes.php)
-
+This approach to content goals was inspired by Jon Kolko's *How I Teach - Reflecting on 15 years in design education* page on [Course outcomes](https://www.howiteachdesign.com/01_1_courseplans_outcomes.php).

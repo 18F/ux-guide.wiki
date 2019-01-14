@@ -45,7 +45,7 @@ The following goals relate directly to the sections outlined in the [table of co
 
 *After reading the **UX at 18F** section, 18F staff will be able to:*
 
-1. Describe the user-centered design process as part of 18F's work (for example, conceptualize design as a series of decisions across phases — per the double-diamond model — that deliberately increase/decrease scope)
+1. Describe the user-centered design process as part of 18F's work (for example, conceptualize design as a series of decisions across [phases that deliberately increase/decrease scope](https://www.designcouncil.org.uk/news-opinion/design-process-what-double-diamond))
 1. Describe the goals of UX designers at 18F. These include: describing the context in which design decisions will be made, helping the team communicate how it might meet user needs, and making user needs a salient part of the team’s decision-making process.
 1. Describe the value of feedback/learning loops, and provide examples of how we introduce them on our teams (e.g., through contextual inquiry, critiques, prototyping, etc.)
 1. Adopt and operationalize a humble mindset when approaching design

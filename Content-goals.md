@@ -4,7 +4,7 @@ As our vision for this guide has evolved, our original goals for it have become 
 
 *After **reading** the UX guide, 18F staff will able to:*
 
-1. Identify our team's values and principles
+1. Identify the UX team's values and principles
 1. Align with and advocate for the UX team’s preferred and non-preferred (not “best” or “worst”) ways of working
 1. Bring greater awareness to our responsibilities as UX designers in the federal government
 1. Describe the contexts in which we employ our [methods](http://methods.18f.gov)

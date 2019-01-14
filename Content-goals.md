@@ -39,7 +39,7 @@ The following goals relate directly to the sections outlined in the [table of co
 *After reading our **values and principles,** 18F staff will be able to:*
 
 1. Identify with their UX-minded colleagues
-1. Engage in values- and principe-based discussions with people on the UX team
+1. Engage in values- and principles-based discussions with people on the UX team
 1. Understand the ways in which the UX team approaches their work, as well as they tailor their approach (i.e., this section should differentiate the UX team's principles from product principles)
 1. Easily reference (for example, to agency partners) things that might feel invisible to us, but make 18F unique
 

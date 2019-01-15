@@ -21,9 +21,10 @@ As our vision for this guide has evolved, our goals have become more resolute. T
 - Determined what design-related material lives where (e.g., Methods vs. this guide)
 
 
+
 ## Section-specific goals
 
-The following goals relate directly to the sections outlined in the [table of contents](https://github.com/18f/ux-guide#table-of-contents).
+The following goals correspond with the sections outlined in the [table of contents](https://github.com/18f/ux-guide#table-of-contents).
 
 ### Introduction
 

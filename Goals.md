@@ -57,8 +57,11 @@ The following goals correspond with the sections outlined in the [table of conte
 
 *After reading **research in government,** 18F staff will be able to:*
 
-1. Understand how design research (that is, using real-world evidence to inform decision-making) subtly shifts the role of civil servants from being “rule experts” towards being “learning experts”
-1. Identify and better account for important legal, ethical, privacy, and other considerations (for example, bias) when executing research
+1. Understand that design research introduces new ways for government agencies to solicit qualitative feedback on their services, and that aligning 18F’s research practices with existing governmental rules and norms helps encourage partner agencies to adopt them
+1. Describe the specific aspects of our research that 18F tailors in order to make our research more normative
+1. Identify and account for relevant legal considerations in their research
+1. Identify and account for relevant privacy considerations in their research
+1. Identify and account for relevant ethics and bias considerations in their research
 1. Know where to go with further questions
 
 

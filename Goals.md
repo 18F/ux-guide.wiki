@@ -57,7 +57,7 @@ The following goals correspond with the sections outlined in the [table of conte
 
 *After reading **research in government,** 18F staff will be able to:*
 
-1. Understand that design research introduces new ways for government agencies to solicit qualitative feedback on their services, and that aligning 18F’s research practices with existing governmental rules and norms helps encourage partner agencies to adopt them
+1. Understand that design research introduces new ways for government to solicit qualitative feedback on its services, and that aligning 18F’s research practices with existing government rules and norms helps encourage agencies to adopt those practices
 1. Describe the specific aspects of our research that 18F tailors in order to make our research more normative
 1. Identify and account for relevant legal considerations in their research
 1. Identify and account for relevant privacy considerations in their research

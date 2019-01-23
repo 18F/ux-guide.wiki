@@ -1,4 +1,4 @@
-As our vision for this guide has evolved, our goals have become more resolute. This page contains section-specific goals to help orient 18F staff in making [contributions](https://github.com/18F/ux-guide/blob/master/CONTRIBUTING.md).
+As our vision for this guide has evolved, our goals have become more resolute. This document contains section-specific goals to orient 18F staff in making [contributions](https://github.com/18F/ux-guide/blob/master/CONTRIBUTING.md).
 
 ## Overall guide
 

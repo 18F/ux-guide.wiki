@@ -79,6 +79,6 @@ By reading the **Privacy, Legal, Bias, and Ethics** articles, 18F staff will be 
 
 ### Design
 
-AfterBy reading **the design section, 18F staff will be able to:
+By reading the **Design** section, 18F staff will be able to:
 - Create prototypes of appropriate fidelity with 18F-sanctioned tools
 - Know when to build or reference a design system

@@ -12,13 +12,11 @@ By **reading** the UX guide, 18F staff will be able to:
 
 By **participating** in the creation of the UX guide, members of 18F’s UX team will be able to:
 
-- Grown as a community of practice by sharing values, principles, and passions
-- Aligned our practices (e.g. implementation of 18F Methods, principles, etc.)
-- Discussed and documented what the team already knows (i.e., tacit knowledge). (Note: We’ll do this by pairing newer and more experienced 18F staff to [create content](https://github.com/18F/ux-guide/blob/master/CONTRIBUTING.md).)
-- Discussed the duties/responsibilities of designers in government
-- Identified reusable templates, case studies, checklists, etc.
-- Determined what design-related material lives where (e.g., Methods vs. this guide)
-
+* Grow as practitioners and colleagues
+* Discuss and document what we already know (tacit knowledge)
+* Describe the UX team as it works today, and as we would like it to work
+* Identify reusable templates, case studies, checklists, etc.
+* Determine what design-related material lives where (for example, 18F Methods vs. this guide)
 
 
 ## Section-specific goals

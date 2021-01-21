@@ -13,5 +13,4 @@ We want our search.gov data to appear in our google analytics.
 ## For reporting purposes
 Filter GA search term queries to include results only where the site search category contains ux-guide.18f.gov
 
-
 This could be set up on any of the microsites that use Search.gov 

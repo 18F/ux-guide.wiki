@@ -9,8 +9,11 @@ We want our search.gov data to appear in our google analytics.
 * In GA, we set the view’s filter “ux-guide.18f.gov/ only” to test for page title = “User Experience Design Guide” instead of hostname. 
   * Search results page title: “[search term] - 18F User Experience Design Guide Search Results”
   * UX Guide page title: “[page name] | 18F User Experience Design Guide”
-* Used form on the Search.gov > analytics > 3rd party tracking page to request that the Microsites GA snippet be added to UX Guide search results
-## For reporting purposes
-Filter GA search term queries to include results only where the site search category contains ux-guide.18f.gov
+### 1/22/2021
+* In GA, we set the view’s filter “ux-guide.18f.gov/ only” back to test only for the hostname "ux-guide.18f.gov". Unfortunately, unless we address cross-domain tracking, visits where someone goes from site > search results > back to site, appear as two sessions
+## For analysis of visits with search
+* Use the view "18F Handbook" which has no filters--includes traffic to all sites on the property
+* Apply an audience segment for the site you want to analyze, e.g. sessions where the _hostname includes ux-guide.18f.gov_
+* Filter GA search term queries to include results only where the _site search category_ contains ux-guide.18f.gov
+* Don't use this view for accurate counts of visits or time-on-site, as it double-counts any pogo-sticking from site to search. Rather this can be used to assess pathways related to search, if you are looking for more detailed information than is in your Search.gov dashboard.
 
-This could be set up on any of the microsites that use Search.gov 

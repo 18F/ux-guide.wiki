@@ -12,9 +12,7 @@ To determine which links are invalid, click the "Details" link to the right of t
 
 ### check for properly-reference internal links
 
-If this section fails, it means one or more of the internal links do not begin with `{{ site.baseurl }}`. To see which pages, expand this section if it is not already expanded and look for the text `ERROR: Internal links must be prefixed with {{site.baseurl}} to work correctly with Federalist Previews. Fix the above pages.` Each line above that text will be a file path indicating a file with a link that does not begin with `{{ site.baseurl }}`. Unfortunately, this check currently does not provide any more context to help you find the invalid link.
-
-If any of the files listed are files that you modified as part of your pull request, you will need to review those files manually. Open one of the files in your preferred editor (or directly in GitHub, from the pull request page, if you prefer) and then look for any links that start with a forward slash `/` character. To fix these links, simply add `{{ site.baseurl }}` before the slash. There may be more than one invalid link in each file, so be sure to check carefully.
+If this section fails, it means one or more of the internal links do not begin with `{{ site.baseurl }}`. To see which pages, scroll to the bottom of the checks page. Here you should see a list of files and corresponding line numbers indicating where the errors are. If any of the files listed were modified as part of your pull request, you will need to fix those links. You can click on an error to be taken to the pull request's "review" interface which will also highlight the invalid links for you. You can edit them directly in GitHub or using your preferred editor. To fix these links, simply add `{{ site.baseurl }}` before the slash. There may be more than one invalid link in each file, so be sure to check carefully.
 
 ### check for broken links
 

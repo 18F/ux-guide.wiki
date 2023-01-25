@@ -22,14 +22,14 @@ list of checks and their statuses.
 This section includes all of the automated processes associated with your PR.
 Each line is a separate check, and looks something like this:
 
-> ![](images/github-green-check.svg)
+> ![a green checkmark status icon](images/github-green-check.svg)
 **invalid links check / no root-relative links in source (pull_request)** [Details]()
 
 The status icon will be one of:
 
-- ![](images/github-green-check.svg) - the check finished successfully. For tests, this means they passed.
-- ![](images/github-red-ex.svg) - the check finished unsuccessfully. For tests, this means something has failed.
-- ![](images/github-yellow-circle.svg) - the check has not yet finished
+- ![a green checkmark status icon](images/github-green-check.svg) - the check finished successfully. For tests, this means they passed.
+- ![a red X status icon](images/github-red-ex.svg) - the check finished unsuccessfully. For tests, this means something has failed.
+- ![a yellow circle status icon](images/github-yellow-circle.svg) - the check has not yet finished
 
 ## My tests failed! Now what?
 
@@ -64,6 +64,12 @@ appear at the top of the file page that says "Commit suggestions." You can click
 that button when you have accepted all of your suggested fixes.
 
 ### Check for broken internal links
+
+If the `invalid link checks / verify internal links are valid` test fails, that
+means that there is a link somewhere that points to another page in the same
+site, but the target does not exist. That could mean that either the target page
+does not exist or, if the link target is an anchor within the page, the anchor
+may not exist.
 
 If this section fails, it most likely means one or more internal links either
 point to a page that does not exist or points to a section within a page that

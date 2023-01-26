@@ -23,7 +23,7 @@ This section includes all of the automated processes associated with your PR.
 Each line is a separate check, and looks something like this:
 
 > ![a green checkmark status icon](images/github-green-check.svg)
-**invalid links check / no root-relative links in source (pull_request)** [Details]()
+**invalid links check / no root-relative links in source (pull_request)** [Details](#)
 
 The status icon will be one of:
 

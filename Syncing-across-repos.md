@@ -80,4 +80,4 @@ should switch to using the `label` trigger instead of the `schedule` trigger.
 
 ## Wiki pages
 
-\<coming soon\>
+Coming soon!

@@ -71,24 +71,38 @@ site, but the target does not exist. That could mean that either the target page
 does not exist or, if the link target is an anchor within the page, the anchor
 may not exist.
 
-If this section fails, it most likely means one or more internal links either
-point to a page that does not exist or points to a section within a page that
-does not exist. To see which pages, expand this section if it is not already
-expanded. Unfortunately, understanding which source pages are causing the error
-can be difficult because this test is run on the ***built*** site, not the
-source.
+Unfortunately, finding the link that's causing problems can be more difficult in
+this case. These tests are run against the ***built*** site, which means it's
+looking at HTML files that are generated and not stored in the repository.
 
-In the output, each broken link begins with something like
-`* At ./_site/research/lead/index.html:384:`. Below that will be some
-explanation of the error to help you diagnose the problem. However, the path on
-the first line (e.g., `_site/research/lead/index.html`) does not exist in the
-source. Instead, you will need to figure out which source page produced the
-built page. In general, you can replace `_site` with `_pages` and replace
-`/index.html` with `.md` to find the right file. If that file also does not
-exist, you may have to search all of the source files to find one with a
-permalink to the built file. In the above example, you might search for
-`permalink: /research/lead/` (note that `_site` and `index.html` are both
-omitted).
+For these tests, you can click the "Details" button next to the `invalid link
+checks / verify internal links are valid` line in the list of checks. This will
+open the full check output. This output includes a lot of information that isn't
+helpful. Instead, find a link in the upper left corner that says "🏠 summary"
+(yes, there's a house icon on the button; no, I don't know why) and click it.
+
+At the bottom of the new page is a section called "Annotations." There will be
+one annotation per error to help you find them all. The error messages will look
+something like:
+
+> **[error message]:** [file]#L[line number]  
+> `in [file]`
+
+The error message will describe the problem with something like "internally
+linking to /page2/ which does not exist." This lets us know we're looking for a
+link that goes to `/page2/` and we need to update it to the correct path.
+
+The file, however, will refer to the *built* file, which does not exist in the
+repo. Most of the time, you can figure out the correct source file by removing
+`/index.html` from the built file. For example, given a built file:
+
+`_site/product/play-baseball/index.html`
+
+We would remove the `/index.html` to identify the source file. In this case, we
+would end up looking for `product/play-baseball.html` or
+`product/play-baseball.md`. The exact path depends on how the repo is configured
+but hopefully this information can help you track down the right file most of
+the time.
 
 ## The invalid links aren't in files that I changed!
 
@@ -97,19 +111,3 @@ pull request, then you do not need to fix them. Instead, add a comment to the
 pull request letting reviewers know that the tests are failing on files outside
 of the PR. Then, create a new issue to fix those links later. You can link
 directly to the test results to help future teammates find them.
-
-
-
----
-
-
-## How to find invalid links
-
-To determine which links are invalid, click the "Details" link to the right of
-the "pull request / verify links" check. This will take you to a page detailing
-the steps taking during the test. By default, the step that failed will be
-expanded, but if not, click the right-facing caret next to the step with a red X
-icon to expand it. You can use the information here to determine which links
-need attention. There are two steps that correspond to the two-step process
-described earlier: "check for properly-referenced internal links" and "check for
-broken links."

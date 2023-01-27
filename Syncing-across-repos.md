@@ -80,4 +80,77 @@ should switch to using the `label` trigger instead of the `schedule` trigger.
 
 ## Wiki pages
 
-Coming soon!
+Some pages of the wikis in this collection of repos are also synced. These are
+the pages that should be consistent across the project:
+
+- our guiding principles
+- our release practices
+- our approach to testing
+- our approach to synchronization
+- the members of our team
+
+The `repo-file-sync-action` relies on the GitHub API to create git trees, but
+wiki repos are not accessible via the API. Instead, for this method, we do
+the synchronization through a small amount of custom code in a GitHub Actions
+workflow.
+
+Our workflow is configured to run in a [matrix strategy](https://docs.github.com/en/actions/using-jobs/using-a-matrix-for-your-jobs).
+Our matrix consists of all the repos that should participate in syncing. Setting
+up a matrix strategy means that our workflow will run multiple times - once for
+each permutation of the provided matrix. Our matrix is one-dimensional, so the
+total number of workflow runs is equal to the number of repos we want to sync.
+
+The workflow is configured to be triggered by changes to wiki pages using the
+[gollum](https://github.com/gollum/gollum) event. Each workflow run follows this
+sequence of steps:
+
+#### 1. Get a temporary access token
+
+In order to interact with multiple repos, we can't rely on either the automatic
+token created by the Action or a personal access token. Instead, we use a
+[GitHub App](https://github.com/apps/18f-project-board-automation) to generate
+a short-term token for us. We use a
+[third-party action called github-app-token](https://github.com/tibdex/github-app-token)
+to take the App credentials and use them to fetch an access token.
+
+The `github-app-token` action needs to know the ID, installation ID, and private
+key of the GitHub App. Contact #admins-github on Slack to get those credentials.
+
+#### 2. Checkout the source wiki that was just changed
+
+Our workflow is triggered by a wiki changing, so we'll start by checking out the
+changed wiki to use as the source of truth. We determine the git URL of the wiki
+by adding `.wiki` to the repo name provided by GitHub when the workflow runs.
+
+#### 3. Checkout the target wiki to update
+
+The target wiki is determined by the `target` value in the matrix. Each workflow
+job run within a single workflow run will have a unique `target` value. For
+example, if the matrix target was `[18f/repo-one, 18f/repo-two]`, there would be
+two workflow job runs. The first's target would be `18f/repo-one` and the
+second's target would be `18f/repo-two`.
+
+The target wiki is the one that will be updated from the source-of-truth wiki
+from step 2.
+
+#### 4. Copy the synchronized files from the source to the target
+
+The list of files that should be synchronized across repos is defined in this
+step. We use `rsync` to copy those files from the source wiki to the target
+repo.
+
+> We use `rsync` because it is better at preventing file corruption than the
+> `cp` command. `rsync` uses checksums to ensure that the copied data is not
+> changed from the source data. It also does partial file transfers which is
+> often faster, but given the small number of files and their nature, that is
+> likely neglible for us.
+
+#### 5. Push any changes to the target wiki
+
+After the files are copied, we use `git` to determine if any files have changed.
+If they have, then we commit and push them directly to the target wiki. Because
+there is no pull request interface for wikis, the changes are made directly to
+the wiki's default branch.
+
+> **NOTE:** This synchronization is one-way. Changes are *pushed* to other
+> repos, not pulled in.

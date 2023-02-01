@@ -6,9 +6,11 @@ synchronized.
 ## Issue and pull request templates
 
 We use issue and pull request templates for consistency and for preserving
-important knowledge. Issue templates help us ensure that our issues have the
+important knowledge:
+ -  **Issue templates** help us ensure that our issues have the
 information necessary for a teammate to pick it up and go work on it without
-having to track down the author to ask for more context. Pull request templates
+having to track down the author to ask for more context. 
+ - **Pull request templates**
 help us remind teammates of all the necessary steps before accepting product
 changes, such as accessibility reviews, outreach approval, etc. Both of these
 templates capture knowledge that the people maintaining these products have

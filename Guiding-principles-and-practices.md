@@ -22,7 +22,7 @@ We use primarily use **labels** to communicate:
  - to which products the work is relevant (e.g. method cards, ux guide, other guides)
  - and the status of the issue (e.g., new issue, needs refinement) 
 
-We use **milestones** as a rough prioritization framework. 
+We use **milestones** as part of a rough prioritization framework: 
 * We organize milestones into three-month increments.
 * We name milestones for the season/year. For example, Winter 2022, Spring 2023, etc.
 * We define high level goals for each three month increment. 

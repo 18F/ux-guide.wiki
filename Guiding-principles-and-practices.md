@@ -15,8 +15,18 @@ The scope of an issue is any task associated with the product. This includes onb
 
 We’ve created a few [issue templates](https://github.com/18F/methods/issues/templates/edit) for basic task tracking, and onboarding an offboarding new teammates. These templates are synced across a few repos to help save time and track work consistently. If you make changes to the templates, an automatic PR should prompt you to check and see whether those changes need to be made to the [UX guide templates](https://github.com/18F/ux-guide/issues/templates/edit) and/or the [Methods templates](https://github.com/18F/methods/issues/templates/edit). You can read more about syncing [here]().
 
-# Labels
-Coming soon!
+# Labels & milestones
+We use primarily use **labels** to communicate:
+ - the type of change the issue will result in (e.g., enhancement, bug fix)
+ - skills the work might require (e.g. UX design, front end, engineering)
+ - to which products the work is relevant (e.g. method cards, ux guide, other guides)
+ - and the status of the issue (e.g., new issue, needs refinement) 
+
+We use **milestones** as a rough prioritization framework. 
+* We organize milestones into three-month increments.
+* We name milestones for the season/year. For example, Winter 2022, Spring 2023, etc.
+* We define high level goals for each three month increment. 
+* We attache milestones to the issues that we believe ladder up to those goals. 
 
 # How issues move through the board
 |Column name |Definition | How issues move|

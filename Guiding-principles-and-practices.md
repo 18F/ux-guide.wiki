@@ -26,7 +26,7 @@ We use **milestones** as part of a rough prioritization framework:
 * We organize milestones into three-month increments.
 * We name milestones for the season/year. For example, Winter 2022, Spring 2023, etc.
 * We define high level goals for each three month increment. 
-* We attache milestones to the issues that we believe ladder up to those goals. 
+* We attach milestones to the issues that we believe ladder up to those goals. 
 
 # How issues move through the board
 |Column name |Definition | How issues move|
